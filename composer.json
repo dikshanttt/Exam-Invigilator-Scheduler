@@ -1,0 +1,18 @@
+{
+    "name": "bca-project/exam-invigilator-scheduler",
+    "description": "Examination Invigilator Scheduling System built with PHP 8.4 and PostgreSQL 18.",
+    "type": "project",
+    "require": {
+        "php": "^8.4",
+        "ext-pdo": "*",
+        "ext-pdo_pgsql": "*"
+    },
+    "autoload": {
+        "files": [
+            "config/app.php",
+            "config/database.php",
+            "includes/functions.php",
+            "includes/csrf.php"
+        ]
+    }
+}
