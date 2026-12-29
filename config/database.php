@@ -19,7 +19,7 @@ define('DB_PORT', env_value('DB_PORT', '5432'));
 define('DB_NAME', env_value('DB_NAME', 'exam_invigilator_db'));
 define('DB_USER', env_value('DB_USER', 'postgres'));
 define('DB_PASS', env_value('DB_PASS', 'dikshant123'));
-
+    
 /**
  * Returns a shared PDO instance connected to PostgreSQL.
  *
